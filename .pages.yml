@@ -1,0 +1,62 @@
+media:
+  - name: perfumes
+    label: Fotos dos perfumes
+    input: assets/img
+    output: assets/img
+    categories: [image]
+    rename: safe
+
+content:
+  - name: products
+    label: Perfumes do catálogo
+    type: file
+    path: data/products.json
+    list: true
+    fields:
+      - name: id
+        label: Identificador interno
+        type: string
+        readonly: true
+      - name: name
+        label: Nome do perfume
+        type: string
+        required: true
+      - name: brand
+        label: Marca
+        type: string
+      - name: detail
+        label: Volume / apresentação
+        type: string
+      - name: price
+        label: Preço do frasco (R$)
+        type: number
+        options:
+          min: 0
+        description: Informe apenas o número, por exemplo 299 ou 199.90. Deixe vazio para preço sob consulta.
+      - name: category
+        label: Categoria
+        type: select
+        options:
+          values:
+            - { value: masculino, label: Masculino }
+            - { value: feminino, label: Feminino }
+            - { value: nicho, label: Nicho }
+      - name: segment
+        label: Segmento
+        type: string
+      - name: family
+        label: Família olfativa
+        type: string
+      - name: notes
+        label: Descrição / notas
+        type: text
+      - name: image
+        label: Foto do perfume
+        type: image
+        options:
+          media: perfumes
+      - name: active
+        label: Exibir no catálogo
+        type: boolean
+        default: true
+        description: Desative para esconder o produto sem apagá-lo.

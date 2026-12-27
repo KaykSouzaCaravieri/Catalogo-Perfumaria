@@ -1,0 +1,347 @@
+[
+  {
+    "id": "pber-001",
+    "name": "Club de Nuit",
+    "detail": "105ml",
+    "price": 299,
+    "category": "masculino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-002",
+    "name": "Fakhar",
+    "detail": "100ml",
+    "price": 249,
+    "category": "masculino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-003",
+    "name": "Odyssey",
+    "detail": "100ml",
+    "price": 219,
+    "category": "masculino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-004",
+    "name": "Art of Arabia I",
+    "detail": "100ml",
+    "price": 299,
+    "category": "masculino",
+    "segment": "Árabe",
+    "image": "https://glissperfumes.com/7035-large_default/pride-art-of-arabia-i.jpg",
+    "active": true
+  },
+  {
+    "id": "pber-005",
+    "name": "Vulcan Feu",
+    "brand": "French Avenue",
+    "detail": "100ml",
+    "price": 349,
+    "image": "vulcan-feu.webp",
+    "category": "masculino",
+    "segment": "Árabe",
+    "family": "Frutado gourmand",
+    "notes": "Notas de manga e frutas vermelhas, coração de baunilha e caramelo, fundo de almíscar e madeiras claras.",
+    "active": true
+  },
+  {
+    "id": "pber-006",
+    "name": "Prada Paradigme",
+    "detail": "100ml",
+    "price": 999,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-007",
+    "name": "Dior Homme Intense",
+    "detail": "100ml",
+    "price": 949,
+    "category": "masculino",
+    "segment": "Designer",
+    "image": "https://perfumecartel.com/cdn/shop/files/dior-homme-intense-hombre.jpg?v=1739476173",
+    "active": true
+  },
+  {
+    "id": "pber-008",
+    "name": "Dior Homme Cologne",
+    "detail": "125ml",
+    "price": 949,
+    "category": "masculino",
+    "segment": "Designer",
+    "image": "https://media.douglas.at/medias/za33eR727127-0-dgl-AT.png?context=bWFzdGVyfGltYWdlc3wzMjc5MTR8aW1hZ2UvcG5nfGFEY3lMMmcyT0M4MU1EUTBOemcwTmpBeE5UQXdOaTk2WVRNelpWSTNNamN4TWpkZk1GOWtaMnd0UVZRdWNHNW58M2ZiZjFmZjhkMjg3NTI4YjRkZWIwYjBkZmIzNTY4Mzg3N2ZkOTliZWFlZjdiOTNmODAyNGMyMGU3MzIwN2IyYw&grid=true&transparent=true",
+    "active": true
+  },
+  {
+    "id": "pber-009",
+    "name": "Dior Homme EDT",
+    "detail": "100ml",
+    "price": 899,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-010",
+    "name": "Stronger With You Intensely",
+    "detail": "100ml",
+    "price": 899,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-011",
+    "name": "Stronger With You Powerfully",
+    "detail": "100ml",
+    "price": 899,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-012",
+    "name": "Bleu de Chanel EDP",
+    "detail": "50ml",
+    "price": 799,
+    "category": "masculino",
+    "segment": "Designer",
+    "image": "https://www.sephora.com/productimages/sku/s1695972-main-zoom.jpg",
+    "active": true
+  },
+  {
+    "id": "pber-013",
+    "name": "Y Eau de Parfum",
+    "detail": "100ml",
+    "price": 949,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-014",
+    "name": "Bvlgari Rain Essence",
+    "detail": "100ml",
+    "price": 699,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-015",
+    "name": "Versace Fraiche",
+    "detail": "200ml",
+    "price": 799,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-016",
+    "name": "Acqua Di Gió Profondo EDP",
+    "detail": "200ml",
+    "price": 899,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-017",
+    "name": "Nautica Voyage",
+    "detail": "100ml",
+    "price": 179,
+    "category": "masculino",
+    "segment": "Designer",
+    "image": "https://www.etirsah.com/storage/photos/shares/etirler_en_son/N%20brendleri/NAUTICA---NAUTICA-VOYAGE-FOR-MEN.jpg",
+    "active": true
+  },
+  {
+    "id": "pber-018",
+    "name": "Davidoff Cool Water",
+    "detail": "125ml",
+    "price": 199,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-019",
+    "name": "Classic Boticário",
+    "detail": "100ml",
+    "price": 119,
+    "category": "masculino",
+    "segment": "Designer",
+    "active": true
+  },
+  {
+    "id": "pber-020",
+    "name": "Xerjoff 40 Knots",
+    "brand": "Xerjoff",
+    "detail": "100ml",
+    "price": 1499,
+    "category": "nicho",
+    "segment": "Masculino",
+    "image": "https://www.parfumarija.com/wp-content/uploads/2024/08/Xerjoff-40-KNOTS-eau-de-parfum-100ml-flacon.png",
+    "active": true
+  },
+  {
+    "id": "pber-021",
+    "name": "Xerjoff Renaissance",
+    "brand": "Xerjoff",
+    "detail": "100ml",
+    "price": 1499,
+    "category": "nicho",
+    "segment": "Masculino",
+    "active": true
+  },
+  {
+    "id": "pber-022",
+    "name": "Durrat Loué",
+    "detail": "100ml",
+    "price": 199,
+    "category": "feminino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-023",
+    "name": "Chants",
+    "detail": "100ml",
+    "price": 199,
+    "category": "feminino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-024",
+    "name": "Sabah Ward",
+    "detail": "100ml",
+    "price": 199,
+    "category": "feminino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-025",
+    "name": "Intrude",
+    "detail": "100ml",
+    "price": 199,
+    "category": "feminino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-026",
+    "name": "Yara",
+    "detail": "100ml",
+    "price": 239,
+    "category": "feminino",
+    "segment": "Árabe",
+    "image": "https://fathyibrahim.com/cdn/shop/files/s-l1200-1_f17ea1f8-64b1-4246-ab73-5eec33481f05.webp?v=1742215995",
+    "active": true
+  },
+  {
+    "id": "pber-027",
+    "name": "Raneen",
+    "detail": "85ml",
+    "price": 249,
+    "category": "feminino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-028",
+    "name": "Pink Eclipse",
+    "detail": "100ml",
+    "price": 279,
+    "category": "feminino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-029",
+    "name": "Delilah",
+    "detail": "100ml",
+    "price": 289,
+    "category": "feminino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-030",
+    "name": "Leonie",
+    "detail": "100ml",
+    "price": 289,
+    "category": "feminino",
+    "segment": "Árabe",
+    "active": true
+  },
+  {
+    "id": "pber-031",
+    "name": "Tharwah",
+    "detail": "100ml",
+    "price": 399,
+    "category": "feminino",
+    "segment": "Árabe",
+    "image": "https://perfumy.pl/hpeciai/bf0d15a8759cfec0becfcbe69f5ccbd1/pol_pl_Lattafa-Tharwah-Silver-woda-perfumowana-100-ml-15109_1.jpg",
+    "active": true
+  },
+  {
+    "id": "pber-032",
+    "brand": "Emporio Armani · Maison Alhambra",
+    "name": "Stronger With You & Toro Black",
+    "detail": "100ml cada",
+    "price": 199.9,
+    "image": "stronger-with-you-toro.webp",
+    "category": "masculino",
+    "segment": "Outros",
+    "family": "Amadeirado especiado",
+    "notes": "Stronger With You: notas de castanha, baunilha e pimenta rosa. Toro Black: notas de tabaco, couro e madeiras escuras.",
+    "active": true
+  },
+  {
+    "id": "pber-033",
+    "brand": "Dior",
+    "name": "Dior Homme",
+    "detail": "Eau de Toilette · 100ml",
+    "price": 399.9,
+    "image": "dior-homme.webp",
+    "category": "masculino",
+    "segment": "Outros",
+    "family": "Amadeirado elegante",
+    "notes": "Notas de bergamota e pimenta rosa, coração de cedro e íris, fundo de vetiver e patchouli.",
+    "active": true
+  },
+  {
+    "id": "pber-034",
+    "brand": "Versace",
+    "name": "Eros Flame",
+    "detail": "Eau de Parfum · 100ml",
+    "price": 299.9,
+    "image": "versace-eros-flame.webp",
+    "category": "masculino",
+    "segment": "Outros",
+    "family": "Cítrico amadeirado",
+    "notes": "Notas de tangerina e pimenta preta, coração de alecrim e gerânio, fundo de baunilha, fava tonka e sândalo.",
+    "active": true
+  },
+  {
+    "id": "pber-035",
+    "brand": "Nuwah",
+    "name": "Nuwah",
+    "detail": "Eau de Parfum · 100ml",
+    "price": null,
+    "image": "nuwah.webp",
+    "category": "masculino",
+    "segment": "Outros",
+    "family": "Fragrância árabe",
+    "notes": "Entre em contato para conhecer mais detalhes desta fragrância.",
+    "active": true
+  }
+]

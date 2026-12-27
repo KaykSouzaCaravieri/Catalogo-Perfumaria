@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fragrâncias selecionadas com cuidado. Conheça a PBer Perfumaria e fale conosco pelo WhatsApp.">
+  <title>PBer Perfumaria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio">
+        <img class="brand-logo" src="assets/img/pber-logo.webp" alt="Logo PBer Perfumaria">
+        <span>PBer Perfumaria</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="#perfumes">Perfumes</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="hero-logo"><img src="assets/img/pber-logo.webp" alt="PBer Perfumaria"></div>
+        <p class="eyebrow">Fragrâncias selecionadas</p>
+        <h1>A magia do <em>perfume</em></h1>
+        <div class="ornament"><i></i><b>◆</b><i></i></div>
+        <p class="hero-copy">Perfumes importados e árabes para quem entende que o aroma é uma assinatura invisível. Escolha o seu e receba em casa.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#perfumes">Ver perfumes</a>
+          <a class="button button-outline whatsapp-link" data-message="Olá! Vim pelo site e gostaria de mais informações." href="#">◉ &nbsp;Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section-wrap" id="perfumes">
+      <div class="section-heading">
+        <p class="eyebrow">Catálogo</p>
+        <h2>Perfumes</h2>
+        <p class="subtitle">A sua escolha.</p>
+      </div>
+      <div class="catalog-tools">
+        <div class="search-sort-row">
+          <label class="sort-control" aria-label="Ordenar perfumes">
+            <span aria-hidden="true">☷</span>
+            <select id="product-sort" aria-label="Ordenar perfumes">
+              <option value="relevance">Relevância</option>
+              <option value="name-asc">Ordem alfabética</option>
+              <option value="price-asc">Menor preço</option>
+              <option value="price-desc">Maior preço</option>
+            </select>
+            <span class="sort-chevron" aria-hidden="true">▾</span>
+          </label>
+          <label class="search-box" for="product-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="product-search" type="search" placeholder="Buscar perfume pelo nome..." autocomplete="off">
+          </label>
+        </div>
+        <div class="category-sort-row">
+          <div class="category-filters" role="group" aria-label="Filtrar perfumes por categoria">
+            <button class="category-filter active" type="button" data-category="todos" aria-pressed="true">Todos</button>
+            <button class="category-filter" type="button" data-category="masculino" aria-pressed="false">Masculino</button>
+            <button class="category-filter" type="button" data-category="feminino" aria-pressed="false">Feminino</button>
+            <button class="category-filter" type="button" data-category="nicho" aria-pressed="false">Nicho</button>
+          </div>
+        </div>
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="about-inner">
+        <p class="eyebrow">A casa</p>
+        <h2>Sobre a PBer Perfumaria</h2>
+        <div class="ornament"><i></i><b>◆</b><i></i></div>
+        <p class="about-lead">Um perfume é muito mais do que uma fragrância: é uma forma de expressão e uma ligação poderosa com as nossas memórias.</p>
+        <p class="about-copy">Cada frasco da nossa seleção é escolhido para revelar esse poder — o de construir uma identidade olfativa e de guardar sensações, momentos e lembranças que ficam com você. Mais do que vender perfumes, queremos convidar você a descobrir um universo de aromas e significados.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="contact-inner">
+        <p class="eyebrow">Contato</p>
+        <h2>Vamos conversar</h2>
+        <p>Para dúvidas e informações sobre pagamento e entrega, fale com a gente.</p>
+        <a class="button button-gold whatsapp-link" data-message="Olá! Vim pelo site e gostaria de mais informações." href="#">Fale conosco pelo WhatsApp</a>
+        <p class="location">⌖ &nbsp;São Paulo — SP</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">PBer Perfumaria</span>
+    <span>© <span id="year"></span> PBer Perfumaria. Todos os direitos reservados.</span>
+  </footer>
+</body>
+</html>
